@@ -6047,10 +6047,15 @@
     react "^18.2.0"
     react-dom "^18.2.0"
 
-"@uniswap/default-token-list@^11.2.0", "@uniswap/default-token-list@^11.8.0":
+"@uniswap/default-token-list@^11.2.0":
   version "11.8.0"
   resolved "https://registry.yarnpkg.com/@uniswap/default-token-list/-/default-token-list-11.8.0.tgz#a430e709a450469fb811f5b4984c00321b82e12c"
   integrity sha512-2U0sRaxrEZCyAr0e2pRueESJDtLl2oR7Zu7GeIaqqN6ocs7Ew2pncnrnrdFvMLSElVNbDS0PyCSPCeE6cj6mwg==
+
+"@uniswap/default-token-list@^16.12.0":
+  version "16.12.0"
+  resolved "https://registry.yarnpkg.com/@uniswap/default-token-list/-/default-token-list-16.12.0.tgz#1ef8861d07e4daf5475c5c332eb42d9b47556511"
+  integrity sha512-PbA8g5pCStiTVfM/Qi0ggYLPoXvqg8QjZvy+ecGqBTDIoUo58mSvku68kgHgpPEwkmPqpMGqI6PZOLP2qf4v0A==
 
 "@uniswap/eslint-config@^1.2.0":
   version "1.2.0"
